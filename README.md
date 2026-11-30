@@ -30,32 +30,6 @@ A Flutter-based mobile application designed for stationery stores to manage inve
 - Build Runner
 - Material 3
 
-## Screenshots
-
-### Splash Screen
-
-![Splash](screenshots/splash.png)
-
-### Home Screen
-
-![Home](screenshots/home.png)
-
-### Inventory Screen
-
-![Inventory](screenshots/inventory.png)
-
-### Sales Screen
-
-![Sales](screenshots/sales.png)
-
-### Purchases Screen
-
-![Purchases](screenshots/purchases.png)
-
-### Reports Screen
-
-![Reports](screenshots/reports.png)
-
 ## Project Structure
 
 ```text
@@ -100,11 +74,4 @@ flutter run
 - Advanced Analytics
 
 ## Author
-
-************
-Fatena Ahmad
-************
-
-## Author
-
 Fatena Ahmad
